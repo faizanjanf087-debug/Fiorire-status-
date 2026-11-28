@@ -1015,3 +1015,9 @@ Roman Urdu meaning: Shukriya! Ye details bhej dein: 1) card par kya likhna hai, 
 - Payment: full amount, not 80%. Customer to pay and send screenshot.
 - Account: M Mahad Zafar, HBL, 06027992698203
 - Pickup: self, FLM (F-11 Markaz)
+
+## 28 Nov 2026 22:32 - Muhammad Shehryar (+92 346 9025980, WhatsApp only) - DELIVERED
+- Order: 40 imported roses, 8 lily buds (white and pink mix, pearls on lilies), 5 tube roses, white and pink flowers, pink sheet wrapping.
+- Total: 71,800. Payment received (amount and date to be confirmed by owner).
+- Delivery address: Street 166, Sector 1, Gulshanabad.
+- Status: DELIVERED (owner, 28 Nov 2026, 10:32 PM).
